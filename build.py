@@ -141,12 +141,20 @@ GUIDES = [
         "title": "Visiting Japan over New Year? Read this first",
         "summary": "What closes from Dec 29 to Jan 3, when trains get packed, and how to plan around it.",
     },
+    {
+        "slug": "tokyo-in-december-2026",
+        "stage": "during",
+        "ja": "師走", "kana": "しわす",
+        "short": "Tokyo in December",
+        "title": "Tokyo in December 2026: 5 dates to plan around",
+        "summary": "Rikugien's night garden, the Imperial Palace Inui-dori opening, Odaiba fireworks, Senso-ji's battledore fair and Skytree's New Year hours.",
+    },
 ]
 for i, g in enumerate(GUIDES, start=1):
     g["code"] = f"{i:02d}"
 
 # Most recently published guide (the one the latest TikTok points to).
-NEWEST = "tokyo-winter-illuminations-2026"
+NEWEST = "tokyo-in-december-2026"
 
 
 # ---- Images: the owner's own media, served from their Wix media library ----
@@ -170,6 +178,7 @@ GUIDE_IMG = {
     "new-year-in-japan": (IMG_FUJI, "c"),
     "japan-tax-free-shopping-2026": (IMG_PHONE, "t"),
     "tokyo-winter-illuminations-2026": (IMG_TRAIN, "t"),
+    "tokyo-in-december-2026": (IMG_FUJI, "t"),
 }
 
 
@@ -453,6 +462,12 @@ NEWYEAR = article(
 <h2>When travel is busiest</h2>
 <p>Japanese residents leave big cities around December 29 to 31 and return around January 2 to 4. Book trains and hotels for those days early.</p>
 
+<h2>2026–27: Nozomi bullet trains are reserved-only</h2>
+<p>From <strong>December 25, 2026 to January 5, 2027</strong> (and again January 9 to 11, 2027), every car on Nozomi trains between Tokyo and Hakata is reserved seating. Cars 1 and 2, normally non-reserved, become reserved too. If you plan to ride Tokyo–Kyoto–Osaka on a Nozomi in those dates, reserve your seat in advance (JR Central's notice).</p>
+
+<h2>2027 first sunrise at Tokyo Skytree</h2>
+<p>Tokyo Skytree opens its decks for the first sunrise on January 1, 2027 (5:30 to 7:30, entry 5:30 to 6:00). The official lottery for 580 tickets at ¥11,000 is open until <strong>November 26, 23:59 Japan time</strong>; results are announced December 1. Skytree also stays open later over the holidays: 9:00 to 22:30 on December 29 to 31, and from 8:00 on January 1 and 2 (last entry one hour before closing).</p>
+
 <h2>A simple plan</h2>
 <ol>
 <li>Book your hotel now. Prices rise and rooms go fast over New Year.</li>
@@ -460,9 +475,12 @@ NEWYEAR = article(
 <li>Carry some cash in case ATMs near you are closed.</li>
 </ol>
 <a class="btn" href="{AGODA_TOKYO}" {AFF}>Check Tokyo hotels for New Year</a>
+<p class="codes">Set up data before you fly so maps and train apps work on arrival. Airalo eSIM codes: <b>JAPANTIPS15</b> 15% off for new users, <b>JAPANTIPS10</b> 10% off for everyone. <a href="{AIRALO_NEW}" {AFF}>Get an Airalo eSIM</a></p>
 """,
     [
         ("Japanese New Year travel and closures (japan-guide.com)", "https://www.japan-guide.com/e/e2276.html"),
+        ("Nozomi reserved-only peak periods (JR Central)", "https://global.jr-central.co.jp/en/nozomi/"),
+        ("Tokyo Skytree first sunrise 2027 and year-end hours (Travel Watch, Oct 20, 2026)", "https://travel.watch.impress.co.jp/docs/news/2149647.html"),
     ],
 )
 
@@ -554,6 +572,49 @@ LIGHTS = article(
     ],
 )
 
+DECEMBER = article(
+    "Tokyo in December 2026: 5 dates to plan around",
+    "Late autumn colour runs into early December: see <strong>Rikugien</strong> lit up at night (Nov 25 to Dec 6) and walk the <strong>Imperial Palace Inui-dori</strong> (Nov 28 to Dec 6). On Saturdays in December, <strong>Odaiba</strong> has 5-minute fireworks at 19:00. Senso-ji's <strong>Hagoita-ichi</strong> fair is Dec 17 to 19, and <strong>Tokyo Skytree</strong> stays open late over New Year.",
+    f"""
+<h2>At a glance</h2>
+<div class="table-scroll"><table>
+<tr><th>What</th><th>Dates</th><th>Time</th><th>Cost / booking</th></tr>
+<tr><td><strong>Rikugien night garden</strong> (Komagome)</td><td>Nov 25 – Dec 6</td><td>18:00–20:30 (last entry 19:30)</td><td>¥1,000 online in advance, ¥1,200 on the day (cash at the gate)</td></tr>
+<tr><td><strong>Imperial Palace Inui-dori</strong></td><td>Nov 28 – Dec 6</td><td>Entry 9:00–15:00</td><td>Queue at Sakashita Gate; bag check</td></tr>
+<tr><td><strong>Odaiba Rainbow Fireworks</strong></td><td>Sat Dec 5, 12, 19, 26</td><td>19:00, about 5 min</td><td>Watch from the Odaiba waterfront; cancelled in bad weather</td></tr>
+<tr><td><strong>Hagoita-ichi</strong> (Senso-ji, Asakusa)</td><td>Dec 17 – 19</td><td>Stalls in the temple grounds</td><td>Free to walk around</td></tr>
+<tr><td><strong>Tokyo Skytree late hours</strong></td><td>Dec 28 – Jan 3</td><td>Until 22:30 on Dec 29–31</td><td>Regular deck tickets</td></tr>
+</table></div>
+
+<h2>1. Rikugien Garden at night</h2>
+<p>This Edo-period strolling garden closes at 17:00 and reopens from 18:00 to 20:30 for its autumn light-up, November 25 to December 6, 2026. New this year: projection mapping on the old Iwasaki storehouse and the bamboo grove. A special night ticket is required: ¥1,000 online in advance or ¥1,200 on the day (the gate takes cash only). Seven minutes on foot from Komagome Station (JR Yamanote Line).</p>
+
+<h2>2. Imperial Palace Inui-dori opening</h2>
+<p>For nine days, November 28 to December 6, the Imperial Household Agency opens the Inui-dori road inside the palace grounds. Enter at Sakashita Gate between 9:00 and 15:00 and walk about 750 m to Inui Gate under the autumn trees. There is a security and bag check, so leave suitcases in a station locker, and allow up to 30 minutes on foot from the nearest stations at busy times.</p>
+
+<h2>3. Odaiba Rainbow Fireworks</h2>
+<p>Four Saturdays: December 5, 12, 19 and 26, 2026, at 19:00 for about 5 minutes, launched off the Statue of Liberty replica in Odaiba. December 19 is set to music. Take the Yurikamome to Odaiba-kaihinkoen or Daiba Station, or the Rinkai Line to Tokyo Teleport. Cancelled in bad weather.</p>
+
+<h2>4. Hagoita-ichi at Senso-ji</h2>
+<p>From December 17 to 19, dozens of stalls in the Senso-ji grounds sell hagoita, decorated wooden paddles that are a New Year good-luck charm. It is one of Asakusa's classic year-end sights.</p>
+
+<h2>5. Tokyo Skytree over New Year</h2>
+<p>Skytree extends its hours: 9:00 to 22:00 on December 28 and January 3, 9:00 to 22:30 on December 29 to 31, and 8:00 to 22:00 on January 1 and 2 (last entry one hour before closing). The lottery for the January 1 first-sunrise opening closes on November 26 at 23:59 Japan time; see our <a href="{{r}}guides/new-year-in-japan/">New Year guide</a>.</p>
+
+<h2>Where to stay</h2>
+<p>Ueno and Asakusa put Rikugien, Senso-ji and Skytree within easy reach. See our <a href="{{r}}guides/where-to-stay-in-tokyo/">where to stay guide</a>.</p>
+<a class="btn" href="{AGODA_TOKYO}" {AFF}>Search Tokyo hotels for December</a>
+<p class="codes">Data for maps and train times: Airalo eSIM codes <b>JAPANTIPS15</b> 15% off for new users, <b>JAPANTIPS10</b> 10% off for everyone. <a href="{AIRALO_NEW}" {AFF}>Get an Airalo eSIM</a></p>
+""",
+    [
+        ("Rikugien night illumination 2026 (Jorudan, Nov 13, 2026)", "https://sp.jorudan.co.jp/leaf/news/jrd_261113_1.html"),
+        ("Autumn Inui-dori public opening 2026 (Imperial Household Agency)", "https://www.kunaicho.go.jp/visit/event/inuidori/inui-r08aki.html"),
+        ("Odaiba Rainbow Fireworks 2026 (official)", "https://www.tokyo-odaiba.net/rainbow2026/"),
+        ("Hagoita-ichi (Senso-ji)", "https://www.senso-ji.jp/annual_event/21.html"),
+        ("Tokyo Skytree year-end hours (Travel Watch, Oct 20, 2026)", "https://travel.watch.impress.co.jp/docs/news/2149647.html"),
+    ],
+)
+
 ARTICLES = {
     "narita-airport-to-tokyo": ("Narita Airport to Tokyo: which train to take", "Skyliner, Access Express or N'EX? How to choose the right train from Narita Airport to Tokyo by where your hotel is.", NARITA),
     "japan-esim-pocket-wifi-sim": ("eSIM vs pocket WiFi vs SIM card for Japan", "How to choose between an eSIM, pocket WiFi and a SIM card for your Japan trip.", ESIM),
@@ -561,6 +622,7 @@ ARTICLES = {
     "where-to-stay-in-tokyo": ("Where to stay in Tokyo on your first trip", "Shinjuku, Shibuya, Ueno/Asakusa or Tokyo Station: how to choose where to stay in Tokyo on your first trip.", STAY),
     "japan-tax-free-shopping-2026": ("Japan tax-free shopping changed on November 1, 2026", "From November 1, 2026 tourists in Japan pay full price and claim the 10% tax back at customs when leaving. How the refund works and how not to lose it.", TAXFREE),
     "new-year-in-japan": ("Visiting Japan over New Year", "What closes in Japan from December 29 to January 3, when trains are busiest, and how to plan your New Year trip.", NEWYEAR),
+    "tokyo-in-december-2026": ("Tokyo in December 2026: 5 dates to plan around", "Tokyo in December 2026: Rikugien night garden (Nov 25 to Dec 6), Imperial Palace Inui-dori (Nov 28 to Dec 6), Odaiba fireworks on Saturdays, Senso-ji Hagoita-ichi (Dec 17 to 19) and Skytree's New Year hours.", DECEMBER),
     "tokyo-winter-illuminations-2026": ("Tokyo winter illuminations 2026: 5 spots and dates", "Dates and hours for Tokyo's 2026 winter illuminations: Marunouchi, Roppongi Hills Keyakizaka, Tokyo Midtown, Shibuya Blue Cave and Yomiuriland Jewellumination.", LIGHTS),
 }
 

@@ -51,3 +51,28 @@
 - **Scheduled:** 20:00 JST winter lights carousel (7 slides, music Japan Trip Finale, location Tokyo, branded content on, AI label off, public). Confirmed in the content list: "11月17日 午後8:00 (GMT+9) Tokyo".
 - Upload notes: in the 1280x900 emulated viewport, clicks by screenshot coordinates landed in the wrong place (the screenshot showed only part of the page). Clicking by ref (find → ref) and JS clicks worked. The ブランドコンテンツ checkbox needed a JS `.click()` on the input.
 - **Next run (11-18):** compare the night-theme carousel vs the white ones (views, avg watch time, % to the end) and the CG video. If night/visual wins, use it for the next places-style post. Plan both 10:00 and 20:00.
+
+## 2026-11-18 – 2026-11-23
+- No entries: the routine did not run (or did not log) on these days. No posts were made, so the account was silent for 6 days.
+
+## 2026-11-24 (run started ~10:05 JST)
+- **Previous posts (TikTok Studio, ~10:10 JST):**
+  - 11-17 20:00 winter lights carousel (night theme): **272 views, 4 likes**, 0 comments, 1 save, 1 share, avg watch 3.8 s, 8.2% to the end, 0 new followers. Traffic 91.8% For You, **8.2% search** (queries: "Tokyo december", "when are the illumination lights in japan", "tokyo lights", "Desember in japan", "events in tokyo november 2026").
+  - 11-17 10:00 CG video (Narita → Tokyo): 175 views, 2 likes, 0 comments, 0 saves/shares, avg watch 2.89 s, **2.2% to the end**, most viewers left at 0:01. Search queries: "Haneda to shinjuku", "klook keisei skyliner", "スカイライナー値段".
+  - 11-16 posts (final): 3-day weekend 293 views / 2 likes; Skyliner 5:20 186 views / 2 likes.
+  - **Takeaways:** the night theme carousel is the best so far on likes, saves and completion (8.2% vs 6.5–7.3% for white slides). The CG video lost people in the first second: don't repeat that format until the opening frame is stronger. Seasonal "what's on in Tokyo in <month>" picks up search traffic, so keep seasonal posts and use month words people search ("Tokyo December").
+  - Comments: 0 on all posts. No replies needed. DMs not checked.
+- **Affiliate dashboards: all three are logged out** in the built-in browser.
+  - Agoda (partners.agoda.com/dashboard) → public landing page, "Sign in" shown; sign-in page asks for email + password.
+  - Klook (affiliate.klook.com/ja/dashboard) → "おかえりなさい！ログイン" screen (requires login + agreeing to terms).
+  - Impact (app.impact.com) → login page.
+  - No numbers recorded today. Owner needs to sign in again (Claude does not enter passwords or accept terms).
+- **Trends checked:** Nozomi reserved-only Dec 25 – Jan 5 and Jan 9–11 (JR Central, confirmed on the official page images); Skytree first sunrise 2027 lottery closes Nov 26 23:59 (580 tickets, ¥11,000, results Dec 1; Travel Watch); Skytree year-end hours; Rikugien night light-up Nov 25 – Dec 6 (projection mapping new); Imperial Palace Inui-dori Nov 28 – Dec 6 (Imperial Household Agency); Odaiba Rainbow Fireworks Sat Dec 5/12/19/26 19:00 (official); Senso-ji Hagoita-ichi Dec 17–19 (official); ALL SHIKOKU Rail Pass price rise Dec 1 (not used); Shuri Castle Seiden reopened Nov 23 with timed reservations (not used; no official source checked). Zojoji bell tickets (Dec 1) not verified, left out.
+- **Decision:** both posts in the night theme (it won last time). 10:00 slot had already passed when the run started, so:
+  - **12:00 JST** conversion: "Japan over New Year? Book these now (one closes Thursday) 🎍" (6 slides: Skytree lottery deadline, Nozomi reserved-only, hotels Dec 29 – Jan 3, keep Jan 1 light, CTA JAPANTIPS15). Music "Happy New Year". Guide: new-year-in-japan (Agoda + Airalo).
+  - **20:00 JST** reach: "Tokyo in December 🎆 5 dates to save (night garden, fireworks, palace road)" (7 slides). Music Japan Trip Finale. Guide: tokyo-in-december-2026 (Agoda + Airalo).
+  - Both public, location Tokyo, branded content on, AI label off. Confirmed in the content list: "11月24日 午後12:00 (GMT+9) Tokyo" and "11月24日 午後8:00 (GMT+9) Tokyo".
+- **Site:** new guide /guides/tokyo-in-december-2026/ (NEWEST). New Year guide updated with the Nozomi reserved-only dates, Skytree first-sunrise lottery and year-end hours, and the Airalo codes.
+- Upload notes: the music "おすすめ" list order changes between visits (the 2nd time "打上花火" was where Japan Trip Finale had been). Pick the track by name (tag the "Use" element via JS, then click it by ref) and verify the 楽曲 section text before scheduling. JS clicks on the time-picker leaves work after the picker has been opened with a real click; the value shows after closing.
+- WebFetch could not open most official pages today (permission prompt not answered); used the built-in browser to read them instead.
+- **Next run (11-25):** compare the two night-theme posts (New Year conversion vs December reach). If the owner has signed in, record the dashboards (Agoda month-to-date, Klook last 7 days, Impact). Skytree lottery angle expires Nov 26.

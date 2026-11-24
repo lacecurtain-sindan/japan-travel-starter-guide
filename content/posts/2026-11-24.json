@@ -1,0 +1,181 @@
+[
+  {
+    "id": "2026-11-24-new-year-book-now",
+    "schedule_jst": "2026-11-24 12:00",
+    "theme": "night",
+    "guide": "new-year-in-japan",
+    "angle": "Conversion: New Year bookings with a real deadline (Skytree first-sunrise lottery closes Nov 26). Agoda hotels on the guide, Airalo code on CTA. Night theme (beat the white slides on 11-17). Moved from 10:00 to 12:00 because the run started after 10:00 JST.",
+    "title": "Japan over New Year? Book these now (one closes Thursday) 🎍",
+    "description": "Coming to Japan for New Year? The Skytree first-sunrise lottery closes Nov 26, Nozomi bullet trains go reserved-only Dec 25–Jan 5, and hotels for Dec 29–Jan 3 fill up fast. Save this 🎍\n\nHotel links + full New Year guide: link in bio. Airalo eSIM code JAPANTIPS15 (15% off, new users). (Affiliate links/code: we may earn a commission at no extra cost to you.)",
+    "hashtags": [
+      "japantravel",
+      "japantips",
+      "newyearinjapan",
+      "tokyoskytree",
+      "shinkansen",
+      "japantrip"
+    ],
+    "slides": [
+      {
+        "type": "cover",
+        "kicker": "In Japan over New Year?",
+        "title": "Book these before December",
+        "sub": "One deadline is [[this Thursday]]. Save this."
+      },
+      {
+        "type": "tip",
+        "n": 1,
+        "total": 4,
+        "title": "Skytree first sunrise",
+        "body": [
+          "Lottery closes [[Nov 26, 23:59 JST]].",
+          "580 tickets at ¥11,000. Results on Dec 1."
+        ],
+        "note": "Decks open 5:30–7:30 on Jan 1."
+      },
+      {
+        "type": "tip",
+        "n": 2,
+        "total": 4,
+        "title": "Nozomi goes reserved-only",
+        "body": [
+          "[[Dec 25 – Jan 5]]: every Nozomi car is reserved.",
+          "Tokyo–Kyoto–Osaka? Book your seat ahead."
+        ],
+        "note": "Same rule again Jan 9–11."
+      },
+      {
+        "type": "tip",
+        "n": 3,
+        "total": 4,
+        "title": "Hotels for Dec 29 – Jan 3",
+        "body": [
+          "Locals travel home then and [[rooms go fast]].",
+          "Lock in a free-cancellation room now."
+        ],
+        "note": "Ueno/Asakusa: near Skytree and Senso-ji."
+      },
+      {
+        "type": "tip",
+        "n": 4,
+        "total": 4,
+        "title": "Keep January 1 light",
+        "body": [
+          "Many museums and small shops close on New Year's Day.",
+          "Plan a [[shrine visit]] instead."
+        ],
+        "note": "Skytree opens at 8:00 on Jan 1 and 2."
+      },
+      {
+        "type": "cta",
+        "title": "Save this for your trip",
+        "sub": "Hotel links + full New Year guide in bio. Data for train apps on arrival:",
+        "code": "JAPANTIPS15",
+        "codeLabel": "Airalo eSIM: 15% off for new users",
+        "pill": "Link in bio"
+      }
+    ],
+    "sources": [
+      "https://travel.watch.impress.co.jp/docs/news/2149647.html (Skytree first sunrise Jan 1 2027: 5:30–7:30, entry 5:30–6:00; official-site lottery 580 tickets ¥11,000; apply Nov 5 12:00 – Nov 26 23:59; results Dec 1; Jan 1–2 open 8:00–22:00)",
+      "https://global.jr-central.co.jp/en/nozomi/ (Nozomi all-reserved peak periods incl. 12.25.2026–1.5.2027 and 1.9.2027–1.11.2027; cars 1–2 become reserved; Tokyo–Hakata)",
+      "https://www.japan-guide.com/e/e2276.html (New Year closures and travel peaks, used in the existing site guide)"
+    ],
+    "status": "SCHEDULED 2026-11-24 12:00 JST (public, music 'Happy New Year' (Official Sound Studio), location Tokyo, branded content on, AI label off, night theme). Confirmed in content list."
+  },
+  {
+    "id": "2026-11-24-tokyo-december",
+    "schedule_jst": "2026-11-24 20:00",
+    "theme": "night",
+    "guide": "tokyo-in-december-2026",
+    "angle": "Reach: seasonal 'what's on' (11-17 winter lights got search traffic for 'Tokyo december', 'events in tokyo november 2026'). Different events from the lights post. Soft conversion: Agoda + Airalo on the new guide.",
+    "title": "Tokyo in December 🎆 5 dates to save (night garden, fireworks, palace road)",
+    "description": "Going to Tokyo in December? Save these 5 dates: a night garden, a palace road open 9 days only, Saturday fireworks over the bay, Asakusa's lucky paddle fair and Skytree's late New Year hours 🎆 Which one would you pick?\n\nFull guide + hotel links: link in bio. Airalo eSIM code JAPANTIPS15 (15% off, new users). (Affiliate links/code: we may earn a commission at no extra cost to you.)",
+    "hashtags": [
+      "japantravel",
+      "japantips",
+      "tokyodecember",
+      "tokyotravel",
+      "odaiba",
+      "asakusa"
+    ],
+    "slides": [
+      {
+        "type": "cover",
+        "kicker": "In Tokyo this December?",
+        "title": "5 dates to save",
+        "sub": "Night gardens, fireworks and a palace road. [[Save this]]."
+      },
+      {
+        "type": "tip",
+        "n": 1,
+        "total": 5,
+        "title": "Rikugien at night",
+        "body": [
+          "[[Nov 25 – Dec 6]], 18:00–20:30.",
+          "Autumn leaves lit up. ¥1,000 online in advance."
+        ],
+        "note": "New this year: projection mapping."
+      },
+      {
+        "type": "tip",
+        "n": 2,
+        "total": 5,
+        "title": "Imperial Palace Inui-dori",
+        "body": [
+          "[[Nov 28 – Dec 6]], entry 9:00–15:00.",
+          "A 750 m walk through the palace."
+        ],
+        "note": "Bag check: leave suitcases at the station."
+      },
+      {
+        "type": "tip",
+        "n": 3,
+        "total": 5,
+        "title": "Odaiba fireworks",
+        "body": [
+          "Saturdays [[Dec 5, 12, 19, 26]] at 19:00.",
+          "About 5 minutes over Tokyo Bay."
+        ],
+        "note": "Dec 19 is set to music."
+      },
+      {
+        "type": "tip",
+        "n": 4,
+        "total": 5,
+        "title": "Senso-ji Hagoita-ichi",
+        "body": [
+          "[[Dec 17 – 19]] in Asakusa.",
+          "Dozens of stalls selling lucky decorated paddles."
+        ],
+        "note": "A classic year-end Tokyo sight."
+      },
+      {
+        "type": "tip",
+        "n": 5,
+        "total": 5,
+        "title": "Skytree stays open late",
+        "body": [
+          "Until [[22:30 on Dec 29–31]].",
+          "From 8:00 on Jan 1 and 2."
+        ],
+        "note": "Last entry 1 hour before closing."
+      },
+      {
+        "type": "cta",
+        "title": "Which one is first?",
+        "sub": "Full guide + hotel links in bio. Data for maps at night:",
+        "code": "JAPANTIPS15",
+        "codeLabel": "Airalo eSIM: 15% off for new users",
+        "pill": "Link in bio"
+      }
+    ],
+    "sources": [
+      "https://sp.jorudan.co.jp/leaf/news/jrd_261113_1.html (Rikugien night: Nov 25 – Dec 6 2026, 18:00–20:30, last entry 19:30, ¥1,000 advance online / ¥1,200 day, cash at window; projection mapping new)",
+      "https://www.kunaicho.go.jp/visit/event/inuidori/inui-r08aki.html (Inui-dori autumn 2026: Nov 28 – Dec 6, entry 9:00–15:00, Sakashita Gate to Inui Gate ~750 m, bag check, leave large luggage in lockers)",
+      "https://www.tokyo-odaiba.net/rainbow2026/ (Dec 5, 12, 19, 26 2026, 19:00, ~5 min; Dec 19 music fireworks; cancelled in bad weather)",
+      "https://www.senso-ji.jp/annual_event/21.html (Hagoita-ichi Dec 17–19, dozens of stalls)",
+      "https://travel.watch.impress.co.jp/docs/news/2149647.html (Skytree year-end hours: Dec 29–31 9:00–22:30; Jan 1–2 8:00–22:00; last entry 1 h before closing)"
+    ],
+    "status": "SCHEDULED 2026-11-24 20:00 JST (public, music Japan Trip Finale, location Tokyo, branded content on, AI label off, night theme). Confirmed in content list."
+  }
+]

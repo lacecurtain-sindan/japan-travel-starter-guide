@@ -76,3 +76,22 @@
 - Upload notes: the music "おすすめ" list order changes between visits (the 2nd time "打上花火" was where Japan Trip Finale had been). Pick the track by name (tag the "Use" element via JS, then click it by ref) and verify the 楽曲 section text before scheduling. JS clicks on the time-picker leaves work after the picker has been opened with a real click; the value shows after closing.
 - WebFetch could not open most official pages today (permission prompt not answered); used the built-in browser to read them instead.
 - **Next run (11-25):** compare the two night-theme posts (New Year conversion vs December reach). If the owner has signed in, record the dashboards (Agoda month-to-date, Klook last 7 days, Impact). Skytree lottery angle expires Nov 26.
+
+## 2026-11-25 – 2026-11-30
+- No entries: the routine did not run (or did not log). No posts after 11-24.
+
+## 2026-12-02 (run at ~09:40 JST) — deadline passed, no posts
+- Per the routine prompt (date ≥ 2026-12-01): no new posts. November results summarised and the owner asked whether to continue.
+- **TikTok (TikTok Studio content list, ~09:50 JST), November public posts on the new strategy:**
+  - 11-16 10:00 3-day weekend: 294 views, 2 likes, 0 comments
+  - 11-16 20:00 Skyliner 5:20: 192 views, 2 likes, 0 comments
+  - 11-17 10:00 CG video Narita → Tokyo: 179 views, 2 likes, 0 comments
+  - 11-17 20:00 winter lights (night theme): 277 views, 4 likes, 0 comments
+  - 11-24 12:00 New Year (night theme): 259 views, 3 likes, 0 comments
+  - 11-24 20:00 Tokyo in December (night theme): 188 views, 6 likes, 1 comment
+  - Total 6 posts, 1,389 views, 19 likes, 1 comment. (The two 11-13 posts were never published.)
+  - Comment (whatsnextjas, ~3 days ago, on Tokyo in December): "Such helpful dates! Tokyo in December looks so pretty". Not replied (no interactions by rule).
+- **Affiliate dashboards: all three still logged out** (Agoda → public landing page, Klook → /ja/home login redirect, Impact → login.user). November totals could not be read.
+  - Last numbers recorded: Agoda month-to-date to 11-17: 2 unique visitors, 0 bookings, $0. Klook 7 days to 11-17: 2 clicks, 0 tickets. Impact/Airalo Oct 30 – Nov 13: 1 click, 0 actions.
+  - No booking or sale was confirmed in November.
+- **Learnings for a possible next phase:** night-theme carousels beat white text slides (likes, saves, completion); seasonal month keywords ("Tokyo December") bring search traffic; the CG video lost viewers in the first second; posting gaps (11-18–23, 11-25–30) broke consistency; the TikTok bio still links to the old Wix site, not the guide site, which likely blocks clicks to the affiliate links.

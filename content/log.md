@@ -95,3 +95,10 @@
   - Last numbers recorded: Agoda month-to-date to 11-17: 2 unique visitors, 0 bookings, $0. Klook 7 days to 11-17: 2 clicks, 0 tickets. Impact/Airalo Oct 30 – Nov 13: 1 click, 0 actions.
   - No booking or sale was confirmed in November.
 - **Learnings for a possible next phase:** night-theme carousels beat white text slides (likes, saves, completion); seasonal month keywords ("Tokyo December") bring search traffic; the CG video lost viewers in the first second; posting gaps (11-18–23, 11-25–30) broke consistency; the TikTok bio still links to the old Wix site, not the guide site, which likely blocks clicks to the affiliate links.
+
+## 2026-12-03 (run at ~13:35 JST) — deadline passed, no posts
+- Per the routine prompt (date ≥ 2026-12-01): no new posts. Owner asked again whether to continue.
+- **TikTok Studio (~13:40 JST): the six November posts no longer appear anywhere.** Content list shows 266 posts with the newest 2026-07-19 (private); profile grid, Studio home "recent posts" and Analytics → Content (28 days) also show no November posts. Yesterday (12-02 09:50) all six were listed. Cause unknown (deleted from the app, or removed by TikTok); no notice found in Studio. The comment from whatsnextjas ("Tokyo in December looks so pretty") is still in the comment list.
+- Account analytics, last 28 days: 1,939 video views (+28.9%), 17 profile views, 25 likes, 0 comments, 10 shares, est. earnings $0. Last 7 days: 195 views, 3 profile views, 5 likes. Traffic: search 51%, For You 37.3%, Following 7.8%, profile 3.9%. Search queries include "japan terminal 2 narita departure", "yomiuriland tokyo illumination", "access express narita tokyo station", "tokyo japan december".
+- Last known per-post numbers for November (12-02): 6 posts, 1,389 views, 19 likes, 1 comment.
+- **Affiliate dashboards: still logged out** (Agoda → public landing page, Klook → /ja/home login redirect, Impact → login.user). No November booking/sale could be confirmed; last recorded numbers were all 0 conversions.
